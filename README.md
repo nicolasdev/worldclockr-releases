@@ -83,6 +83,7 @@ WorldClockr runs on your computer. Its only network connection is a request to G
 
 ## Feedback
 
+- **A question?** Write to [info@creaspira.ca](mailto:info@creaspira.ca).
 - **Found a bug?** [Open an issue](https://github.com/nicolasdev/worldclockr-releases/issues/new/choose) with your WorldClockr version and the steps that lead to it.
 - **An idea or a suggestion?** Post it in [Ideas](https://github.com/nicolasdev/worldclockr-releases/discussions/categories/ideas), where others can vote for it.
 
