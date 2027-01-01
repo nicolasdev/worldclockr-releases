@@ -93,6 +93,10 @@ Both need a free GitHub account.
 
 City and time zone data from [GeoNames](https://www.geonames.org), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Country names from the [Unicode CLDR](https://cldr.unicode.org).
 
+## Support WorldClockr
+
+WorldClockr is free. If it is useful to you, you can [support its development](https://buy.stripe.com/fZueVd2fF9hbbfffF20sU01) with the amount of your choice, on Stripe's page, in your browser: WorldClockr sees neither your card nor who paid. **Support**, in the settings, opens the same page. Every 5 to 7 days, opening the main window asks once, never in the first days: "Later" asks again 5 to 7 days later, "I already supported it" or "Support" leave you alone for six months.
+
 ## License
 
 WorldClockr is freeware: free to use, for personal or commercial purposes. See [LICENSE](LICENSE).
